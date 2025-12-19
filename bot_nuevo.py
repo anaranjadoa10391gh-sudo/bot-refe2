@@ -13,8 +13,8 @@ from telegram.ext import (
 )
 
 # ================= CONFIG =================
-TOKEN = os.getenv("8536641039:AAHo2v0gKhMasGsBp6c60I8Mqnv9iM9Hchk")   # token desde Render
-CHANNEL_ID = -1003540201441      # tu canal
+TOKEN = TOKEN = os.getenv("BOT_TOKEN")
+CHANNEL_ID = -1003540201441      
 # ==========================================
 
 
@@ -86,3 +86,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
